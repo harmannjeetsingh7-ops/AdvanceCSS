@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>SVG Bar Chart</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Progress Bar</h1>
+    <p>Click and hold the chart.</p>
+
+    <svg viewBox="0 0 400 100">
+
+        <!-- Background bar -->
+        <rect width="400" height="50" y="40" fill="lightgray"/>
+
+        <!-- Animated bar -->
+        <rect id="bar" width="0" height="50" y="40" fill="purple"/>
+
+        <!-- Percentage -->
+        <text x="200" y="30" text-anchor="middle">75%</text>
+
+    </svg>
+
+    <script src="js/charts.js"></script>
+</body>
+</html>
