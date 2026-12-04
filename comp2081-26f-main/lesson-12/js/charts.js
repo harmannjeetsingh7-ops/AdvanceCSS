@@ -1,6 +1,6 @@
 // STEP 11: Get length of path for circle (circumference)
 
-
+let path = document.querySelector("circle");
 // STEP 12: Set the length of the space between dashes to the full circumference
 
 
